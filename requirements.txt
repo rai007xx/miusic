@@ -1,0 +1,7 @@
+discord.py[voice]>=2.7
+yt-dlp[default]
+deno
+Pillow
+python-dotenv
+davey==0.1.7
+davey==0.1.7
